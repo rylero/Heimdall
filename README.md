@@ -1,6 +1,8 @@
 # Heimdall
 I have tried many times to build an Object Detection/Vision for FRC. My first attempt was in 2024, when I was on team 972, where we built a super simple system that was just a python script managing yolo and sending the position to the robot via network tables. It never saw competition. In 2025 I use a simple approach, by using a PID controller to turn towards the nearest detected algae from Photonvision. This system was actually used in competition, however I wanted better reliability, and the ability to track the actual position, not just relative angle. In Dec 2025, I built my first full Object Detection system, which used TensorRT with RfDetr, and managed to get within 5cm of a alage center repeatedly. However it wasn't used that year due to time restrictions. This is my latest attempt. Heimdall (named after the all seeing watcher of the Bifrost in Norse Mythology), is an attempt to build an all in one system that supports low latency inference, advanced object tracking and filtering, moving object tracking, path planning, and april tags with a gyro constrained coprocessor based method.
 
+Detection: https://github.com/rylero/Heimdall/edit/main/README.md
+
 <table border="0">
   <tr>
     <td>
